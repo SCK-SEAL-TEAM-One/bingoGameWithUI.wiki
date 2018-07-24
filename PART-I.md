@@ -27,7 +27,8 @@ var pickUpNumber int
 startNumber := 1
 ```
 ## Constants
-ตัวแปร constants เป็นค่าคงที่ ซึ่งใช้ใน package bingogame ไฟล์ game.go
+ตัวแปร constants เป็นตัวแปรสำหรับเก็บค่าคงที่ มักจะใช้กับตัวแปรที่ถูกเรียกใช้บ่อย ๆ และไม่มีการเปลี่ยนค่า
+ยกตัวอย่างเช่น
 ```
 const notfound = -1 
 ```
