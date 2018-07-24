@@ -5,7 +5,9 @@ Welcome to the bingoGameWithUI wiki!
 * Values
 * Variables
 * Constants
+```
 const notfound = -1
+```
 * For
 * If/Else
 * Switch
