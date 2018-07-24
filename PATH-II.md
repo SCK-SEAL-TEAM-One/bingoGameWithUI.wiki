@@ -24,6 +24,8 @@
 ## Quandrants 4
 
 
+ -
+
 
 
 รูปตัวอย่าง Agile testing quadrants
