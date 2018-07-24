@@ -5,17 +5,27 @@ Welcome to the bingoGameWithUI wiki!
 * Values
 * Variables
 * Constants
+const notfound = -1
 * For
 * If/Else
 * Switch
 * Arrays
+[]int{45, 14, 41, 32, 11, 36}
 * Slices
 * Maps
 * Range
 * Functions
+func NewNumberBox(endNumber int) []int {
+	startNumber := 1
+	return Shuffle(startNumber, endNumber)
+}
 * Multiple Return Values
 * Pointers
 * Structs
+type StartGameRequest struct {
+	PlayerOne string `json:"playerOne"`
+	PlayerTwo string `json:"playerTwo"`
+}
 * Methods
 * Interfaces
 * Errors
@@ -25,6 +35,11 @@ Welcome to the bingoGameWithUI wiki!
 * Random Numbers
 * Number Parsing
 * Net/http
+func (a *Api) PlayHandler(writer http.ResponseWriter, request *http.Request) {
+	playResponse := a.GameService.PlayGame()
+	playJson, _ := json.Marshal(playResponse)
+	writer.Write(playJson)
+}
 
 
 
