@@ -36,7 +36,9 @@ const notfound = -1
 For loop เป็นตัวดำเนินการที่ทำให้เกิดการทำซ้ำของชุดคำสั่งที่อยู่ภายใน For loop
 ยกตัวอย่างเช่น
 ```
-
+for index := 0; index < length; index++ {
+		shuffle[index] = index + startNumber
+	}
 ```
 ## If/Else
 ```
