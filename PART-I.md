@@ -1,7 +1,6 @@
 Welcome to the bingoGameWithUI wiki!
 
 # PART I : ใช้อะไรของภาษา GO บ้าง
-## Fmt
 ## Values
 ## Variables
 ## Constants
@@ -39,6 +38,7 @@ type StartGameRequest struct {
 ## Epoch
 ## Random Numbers
 ## Number Parsing
+## Fmt
 ## Net/http
 
 
