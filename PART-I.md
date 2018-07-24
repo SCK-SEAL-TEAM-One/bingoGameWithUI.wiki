@@ -128,6 +128,11 @@ funcShuffl(startNumber,endNumber int) []int {
 
 ```
 ## Range
+คือ ช่วงของข้อมูลใดข้อมูลหนึ่ง โดยสามารถูกอ้างถึงได้ด้วยคำสั่ง range
+ยกตัวอย่างเช่น
+```
+
+```
 ## Functions
 func NewNumberBox(endNumber int) []int {
 	startNumber := 1
