@@ -109,7 +109,7 @@ func MockNumberBoxForCase2() []int {
 คือ ประเภทของข้อมูลที่ถูกเก็บไว้ในรูปแบบของ key กับ value โดยสามารถอ้างอิงค่า key เพื่อนำค่า value ที่ถูกผูกอยู่กับ key นั้น ๆ มาใช้ได้
 ยกตัวอย่างเช่น
 ```
-
+MockNumberBoxForCase2
 ```
 ## Maps
 ## Range
