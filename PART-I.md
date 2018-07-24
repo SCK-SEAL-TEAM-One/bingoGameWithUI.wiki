@@ -31,11 +31,11 @@ return positionX != notfound && positionY != notfound
 โดยการประกาศตัวแปรเต็มรูปแบบเป็นดังนี้
 
 ```
-var pickUpNumber int
+var pickUpNumber int จาก method PickUpNumber package bingogame
 ```
 นอกจากนี้ยังมีการประกาศตัวแปรอย่างย่อ ซึ่งตัวภาษา GO จะทำการกำหนดประเภทของตัวแปรให้เลยตามค่าที่ใส่เข้ามา ดังตัวอย่างนี้
 ```
-startNumber := 1
+startNumber := 1 จาก function NewNumberBox package bingogame
 ```
 ## Constants
 ตัวแปร constants เป็นตัวแปรสำหรับเก็บค่าคงที่ มักจะใช้กับตัวแปรที่ถูกเรียกใช้บ่อย ๆ และไม่มีการเปลี่ยนแปลงค่า
