@@ -106,10 +106,21 @@ func MockNumberBoxForCase2() []int {
 จาก function MockNumberBoxForCase2 package bingogame
 ```
 ## Slices
+ลักษณะคล้ายๆ array แต่จะไม่ต้องต้องมากำหนดขนาดแบบ array ก่อนสามารถเพิ่มค่าเข้าไปได้ทีหลัง
 
 ```
-MockNumberBoxForCase2
+funcShuffl(startNumber,endNumber int) []int {
+	length := endNumber - startNumber + 1
+	shuffle := make([]int, length)
+	for index := 0; index < length; index++ {
+		shuffle[index] = index + startNumber
+	}
+	
+}
+
+จากฟังก์ชัน Shuffle
 ```
+
 ## Maps
 คือ ประเภทของข้อมูลที่ถูกเก็บไว้ในรูปแบบของ key กับ value โดยสามารถอ้างอิงค่า key เพื่อนำค่า value ที่ถูกผูกอยู่กับ key นั้น ๆ มาใช้ได้
 ยกตัวอย่างเช่น
