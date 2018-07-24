@@ -20,11 +20,11 @@ length := endNumber - startNumber + 1
 โดยการประกาศตัวแปรเต็มรูปแบบเป็นดังนี้
 
 ```
-
+var pickUpNumber int
 ```
 นอกจากนี้ยังมีการประกาศตัวแปรอย่างย่อ ซึ่งตัวภาษา GO จะทำการกำหนดประเภทของตัวแปรให้เลยตามค่าที่ใส่เข้ามา ดังตัวอย่างนี้
 ```
-
+startNumber := 1
 ```
 ## Constants
 ตัวแปร constants เป็นค่าคงที่ ซึ่งใช้ใน package bingogame ไฟล์ game.go
