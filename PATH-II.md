@@ -14,6 +14,8 @@
 
   Story Tests
 
+  ต้องเล่นชนะ bingo ในแนว ตั้ง,นอน,เฉียง
+
 
 ## Quandrants 3 
 
