@@ -20,6 +20,8 @@
 
  UAT(User Acceptance Test )
 
+ใช้ robot framework ในการ Test UAT
+
 
 ## Quandrants 4
 
