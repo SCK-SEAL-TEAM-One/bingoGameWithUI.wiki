@@ -149,7 +149,17 @@ func Test_NewNumberBox_Input_75_Should_Be_Number_1_To_75(t *testing.T) {
 คือ ช่วงของข้อมูลใดข้อมูลหนึ่ง โดยสามารถูกอ้างถึงได้ด้วยคำสั่ง range
 ยกตัวอย่างเช่น
 ```
-
+func (p Player) CheckNumber(number int) (int, int) {
+	for rowIndex := range p.Ticket.Grid {
+		for columnIndex := range p.Ticket.Grid[rowIndex] {
+			if number == p.Ticket.GetGridNumber(rowIndex, columnIndex) {
+				return rowIndex + 1, columnIndex + 1
+			}
+		}
+	}
+	return -1, -1
+}
+จากฟังก์ชัน checkNumber  โดยไล่เช็คทีละแถวใน row และ column 
 ```
 ## Functions
 คือ การรวบรวมส่วนของโค้ดที่ทำงานเพื่อวัตถุประสงค์บางอย่างซ้ำ ๆ กันเอาไว้ เพื่อให้สามารถเรียกใช้ซ้ำได้โดยไม่ต้องสร้างขึ้นมาซ้ำ ๆ
