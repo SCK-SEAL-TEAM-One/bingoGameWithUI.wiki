@@ -109,7 +109,7 @@ func MockNumberBoxForCase2() []int {
 ลักษณะคล้ายๆ array แต่จะไม่ต้องต้องมากำหนดขนาดแบบ array ก่อนสามารถเพิ่มค่าเข้าไปได้ทีหลัง
 
 ```
-funcShuffl(startNumber,endNumber int) []int {
+funcShuffle(startNumber,endNumber int) []int {
 	length := endNumber - startNumber + 1
 	shuffle := make([]int, length)
 	for index := 0; index < length; index++ {
