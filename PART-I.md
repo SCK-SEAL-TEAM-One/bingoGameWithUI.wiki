@@ -52,6 +52,8 @@ for index := 0; index < length; index++ {
 	}
 ```
 ## If/Else
+จะถูกใช้เมื่อต้องการเปรียบเทียบเงื่อนไข และจะทำชุดคำสั่งที่อยู่ภายในตัวมันเมื่อเงื่อนไขเป็นจริง (true)
+ยกตัวอย่างเช่น
 ```
 if p.Ticket.Grid[positionX][positionY].Status == false {
 		return false
