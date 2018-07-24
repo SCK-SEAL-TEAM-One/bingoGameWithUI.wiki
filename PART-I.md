@@ -118,7 +118,7 @@ funcShuffl(startNumber,endNumber int) []int {
 	
 }
 
-จากฟังก์ชัน Shuffle
+จากฟังก์ชัน Shuffle package bingogame
 ```
 
 ## Maps
