@@ -1,12 +1,13 @@
 Welcome to the bingoGameWithUI wiki!
 
 # PART I : ใช้อะไรของภาษา GO บ้าง
-* Fmt
-* Values
-* Variables
-* Constants
+## Fmt
+## Values
+## Variables
+## Constants
+-1 ตัวแปร constants เป็นค่าคงที่ ซึ่งใช้ใน package bingogame ไฟล์ game.go
 ```
-const notfound = -1
+const notfound = -1 
 ```
 * For
 * If/Else
