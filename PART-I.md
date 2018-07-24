@@ -5,15 +5,17 @@ Welcome to the bingoGameWithUI wiki!
 ## Values
 ## Variables
 ## Constants
--1 ตัวแปร constants เป็นค่าคงที่ ซึ่งใช้ใน package bingogame ไฟล์ game.go
+ตัวแปร constants เป็นค่าคงที่ ซึ่งใช้ใน package bingogame ไฟล์ game.go
 ```
 const notfound = -1 
 ```
 * For
 * If/Else
 * Switch
-* Arrays
+## Arrays
+```
 []int{45, 14, 41, 32, 11, 36}
+```
 * Slices
 * Maps
 * Range
