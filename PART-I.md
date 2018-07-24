@@ -134,10 +134,14 @@ funcShuffl(startNumber,endNumber int) []int {
 
 ```
 ## Functions
+คือ การรวบรวมส่วนของโค้ดที่ทำงานเพื่อวัตถุประสงค์บางอย่างซ้ำ ๆ กันเอาไว้ เพื่อให้สามารถเรียกใช้ซ้ำได้โดยไม่ต้องสร้างขึ้นมาซ้ำ ๆ
+ยกตัวอย่างเช่น
+```
 func NewNumberBox(endNumber int) []int {
 	startNumber := 1
 	return Shuffle(startNumber, endNumber)
 }
+```
 ## Multiple Return Values
 ## Pointers
 ## Structs
