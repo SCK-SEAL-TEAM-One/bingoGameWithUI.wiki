@@ -3,6 +3,8 @@
 
   Unit Testing
 
+  ในภาษา Go จะมี Library ช่วยในการทำ Unit Test คือ "testing"
+
 
 ## Quadrants 2 
 
