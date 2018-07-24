@@ -23,7 +23,7 @@ length := endNumber - startNumber + 1
 ```
 ยกตัวอย่างเช่น
 ```
-
+return positionX != notfound && positionY != notfound
 ```
 
 ## Variables
