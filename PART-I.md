@@ -13,7 +13,7 @@ Operator คือ สัญลักษณ์ทางคณิตศาสต�
 ```
 ยกตัวอย่างเช่น
 ```
-length := endNumber - startNumber + 1
+length := endNumber - startNumber + 1 จาก function Shuffle package bingogame
 ```
 และสัญลักษณ์ทางตรรกศาสตร์
 ```
@@ -23,7 +23,7 @@ length := endNumber - startNumber + 1
 ```
 ยกตัวอย่างเช่น
 ```
-return positionX != notfound && positionY != notfound
+return positionX != notfound && positionY != notfound จาก function isInTicket package bingogame
 ```
 
 ## Variables
