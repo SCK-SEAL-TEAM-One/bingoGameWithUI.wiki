@@ -59,6 +59,7 @@ for index := 0; index < length; index++ {
 if p.Ticket.Grid[positionX][positionY].Status == false {
 		return false
 	}
+จาก method Mark package bingogame
 ```
 ## Switch
 เป็นคำสั่งสำหรับสร้างเงื่อนไขที่มีผลลัพธ์เป็นตัวเลือกหลายแบบ
