@@ -125,7 +125,25 @@ funcShuffl(startNumber,endNumber int) []int {
 คือ ประเภทของข้อมูลที่ถูกเก็บไว้ในรูปแบบของ key กับ value โดยสามารถอ้างอิงค่า key เพื่อนำค่า value ที่ถูกผูกอยู่กับ key นั้น ๆ มาใช้ได้
 ยกตัวอย่างเช่น
 ```
+func Test_NewNumberBox_Input_75_Should_Be_Number_1_To_75(t *testing.T) {
+	number := 75
+	expectedlength := 75
+	actualNumbers := NewNumberBox(number)
 
+	if expectedlength != len(actualNumbers) {
+		t.Errorf("expected Array Length  %v but got %v", expectedlength, len(actualNumbers))
+	}
+
+	unique := map[int]bool{}
+	for index := 0; index < number; index++ {
+		value := actualNumbers[index]
+		if unique[value] {
+			t.Errorf("expected Array is Unique")
+			break
+		}
+		unique[value] = true
+	}
+}
 ```
 ## Range
 คือ ช่วงของข้อมูลใดข้อมูลหนึ่ง โดยสามารถูกอ้างถึงได้ด้วยคำสั่ง range
