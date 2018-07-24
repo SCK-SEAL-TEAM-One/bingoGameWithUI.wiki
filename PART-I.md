@@ -161,6 +161,11 @@ func NewNumberBox(endNumber int) []int {
 }
 ```
 ## Multiple Return Values
+คือ การคืนค่ากลับมามากกว่า 1 ค่าพร้อมกัน
+ยกตัวอย่างเช่น
+```
+
+```
 ## Pointers
 ## Structs
 type StartGameRequest struct {
