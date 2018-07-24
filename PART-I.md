@@ -100,7 +100,10 @@ switch mockId {
 คือ ประเภทของข้อมูลที่ถูกเก็บเป็นลำดับไว้ในตัวแปรเดียวกัน โดยสามารถอ้างอิงเลขลำดับของตัวแปร array นั้น ๆ เพื่อเข้าถึงค่าที่อยู่ภายในตัวแปร array ได้
 ยกตัวอย่างเช่น
 ```
-[]int{45, 14, 41, 32, 11, 36}
+func MockNumberBoxForCase2() []int {
+	return []int{45, 14, 41, 32, 11, 36}
+}
+จาก function MockNumberBoxForCase2 package bingogame
 ```
 ## Slices
 ## Maps
