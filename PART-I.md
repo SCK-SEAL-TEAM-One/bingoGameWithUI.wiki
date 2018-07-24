@@ -50,6 +50,7 @@ For loop เป็นตัวดำเนินการที่ทำให�
 for index := 0; index < length; index++ {
 		shuffle[index] = index + startNumber
 	}
+จาก function Shuffle package bingogame
 ```
 ## If/Else
 จะถูกใช้เมื่อต้องการเปรียบเทียบเงื่อนไข และจะทำชุดคำสั่งที่อยู่ภายในตัวมันเมื่อเงื่อนไขเป็นจริง (true)
