@@ -13,7 +13,7 @@ Operator คือ สัญลักษณ์ทางคณิตศาสต�
 ```
 ยกตัวอย่างเช่น
 ```
-
+length := endNumber - startNumber + 1
 ```
 ## Variables
 ## Constants
