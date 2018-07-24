@@ -193,6 +193,16 @@ err := json.NewDecoder(request.Body).Decode(&request)
 จาก method StartGameHandler package api
 ```
 ## Epoch
+คือ การนำตัวเลขของเวลามาใช้งานเช่น seconds, milliseconds และ nanoseconds ของ Unix
+```
+for index := len(shuffle) - 1; index > 0; index-- {
+		secondsSince1970 := time.Now().UTC().UnixNano()
+		rand.Seed(secondsSince1970)
+		randomIndex := rand.Intn(index + 1)
+		shuffle[index], shuffle[randomIndex] = shuffle[randomIndex], shuffle[index]
+	}
+จากฟังก์ชัน Shuffle package bingogame
+```
 ## Random Numbers
 ## Number Parsing
 ## Fmt
