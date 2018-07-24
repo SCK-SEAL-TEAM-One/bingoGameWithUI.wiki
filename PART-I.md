@@ -177,6 +177,11 @@ type StartGameRequest struct {
 ## Errors
 ## String Formatting
 ## JSON
+คือ Java Script Object Notation เป็นวิธีการที่ทำให้ JavaScript แลกเปลี่ยนข้อมูลกับ Server ได้ 
+```
+err := json.NewDecoder(request.Body).Decode(&request)
+จาก method StartGameHandler package api
+```
 ## Epoch
 ## Random Numbers
 ## Number Parsing
