@@ -39,6 +39,11 @@ For loop เป็นตัวดำเนินการที่ทำให�
 
 ```
 ## If/Else
+```
+if p.Ticket.Grid[positionX][positionY].Status == false {
+		return false
+	}
+```
 ## Switch
 ## Arrays
 ```
