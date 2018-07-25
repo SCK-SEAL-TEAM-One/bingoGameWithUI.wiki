@@ -304,6 +304,25 @@ func main() {
 จากฟังก์ชั่น main มีการเรียกใช้ฟังก์ชั่น HandleFunc ใน package net/http สำหรับทำ Router 
 
 
+## Append 
+คือ การเพิ่ม data ใหม่ไว้ที่ท้ายของ Slice
+```
+func (gs *GameService) NewGame(playerNames []string) error {
+	allPlayer := []bingogame.Player{}
+	for _, playerName := range playerNames {
+		ticket := bingogame.NewTicket(numberOfGrid)
+		ticket = bingogame.GenerateTicketNumber(ticket)
+		player := bingogame.NewPlayer(playerName, ticket)
+		allPlayer = append(allPlayer, player)
+	}
+	numberBox := bingogame.NewNumberBox(numberInBox)
+	gs.Game = bingogame.NewGame(allPlayer, numberBox)
+	return nil
+}
+```
+
+
+
 
 
 
