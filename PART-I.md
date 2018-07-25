@@ -287,8 +287,21 @@ if expectedlength != len(actualNumbers)
 จาก Test_NewNumberBox_Input_75_Should_Be_Number_1_To_75 package bingogame_test
 ```
 ## Net/http
+คือ package ของ Go ที่ใช้ในการสร้าง Web Server ยกตัวาอย่างเช่น
+```
+func main() {
+	api := apiPackage.Api{GameService: &service.GameService{}}
+	http.HandleFunc("/bingo/start", api.StartGameHandler)
+	http.HandleFunc("/bingo/info", api.GetPlayersInfoHandler)
+	http.HandleFunc("/bingo/play", api.PlayHandler)
+	http.HandleFunc("/bingo/ticket/change", api.ChangeTicketHandler)
+	fs := http.FileServer(http.Dir("./public"))
+	http.Handle("/bingogame/", http.StripPrefix("/bingogame/", fs))
 
-
+	log.Fatal(http.ListenAndServe(":3000", nil))
+}
+```
+จากฟังก์ชั่น main มีการเรียกใช้ฟังก์ชั่น HandleFunc ใน package net/http สำหรับทำ Router 
 
 
 
