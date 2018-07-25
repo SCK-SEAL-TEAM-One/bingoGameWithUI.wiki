@@ -287,7 +287,7 @@ if expectedlength != len(actualNumbers)
 จาก Test_NewNumberBox_Input_75_Should_Be_Number_1_To_75 package bingogame_test
 ```
 ## Net/http
-คือ package ของ Go ที่ใช้ในการสร้าง Web Server ยกตัวาอย่างเช่น
+คือ package ของ Go ที่ใช้ในการสร้าง Web Server ยกตัวอย่างเช่น
 ```
 func main() {
 	api := apiPackage.Api{GameService: &service.GameService{}}
