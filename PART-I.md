@@ -184,6 +184,9 @@ func (p Player) CheckNumber(number int) (int, int) {
 	}
 	return -1, -1
 }
+จากฟังก์ชัน CheckNumber ในไฟล์ player.go เป็นการเช็คตัวเลขใน Ticket ของผู้เล่นว่ามีตัวเลขตรงตามที่สุ่มได้หรือไม่
+ถ้ามีจะ Return ตำแหน่งของเลขที่พบเป็น Row และ Column หรือ ถ้าไม่พบจะ Return -1,-1 เหตุผลที่ใช้ -1 เนื่องจาก Array จะเริ่มที่
+Index 0 ซึ่ง -1 จะแทนค่าที่ไม่อยู่ใน Array
 ```
 ## Pointers
 ## Structs
