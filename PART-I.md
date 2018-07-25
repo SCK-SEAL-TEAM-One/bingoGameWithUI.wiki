@@ -174,7 +174,16 @@ func NewNumberBox(endNumber int) []int {
 คือ การคืนค่ากลับมามากกว่า 1 ค่าพร้อมกัน
 ยกตัวอย่างเช่น
 ```
-
+func (p Player) CheckNumber(number int) (int, int) {
+	for rowIndex := range p.Ticket.Grid {
+		for columnIndex := range p.Ticket.Grid[rowIndex] {
+			if number == p.Ticket.GetGridNumber(rowIndex, columnIndex) {
+				return rowIndex + 1, columnIndex + 1
+			}
+		}
+	}
+	return -1, -1
+}
 ```
 ## Pointers
 ## Structs
