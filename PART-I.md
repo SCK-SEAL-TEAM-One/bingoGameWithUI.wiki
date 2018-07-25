@@ -180,10 +180,12 @@ func NewNumberBox(endNumber int) []int {
 ## Structs
 
 ```
-type StartGameRequest struct {
-	PlayerOne string `json:"playerOne"`
-	PlayerTwo string `json:"playerTwo"`
+type Ticket struct {
+	SizeX int       `json:"sizeX"`
+	SizeY int       `json:"sizeY"`
+	Grid  [][]State `json:"grid"`
 }
+จาก package bingogame
 ```
 ## Methods
 ## Interfaces
