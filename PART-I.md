@@ -185,11 +185,26 @@ func (p Player) CheckNumber(number int) (int, int) {
 	return -1, -1
 }
 ```
-จากฟังก์ชัน CheckNumber ในไฟล์ player.go เป็นการเช็คตัวเลขใน Ticket ของผู้เล่นว่ามีตัวเลขตรงตามที่สุ่มได้หรือไม่
+จากฟังก์ชัน CheckNumber ข้างต้น (ในไฟล์ player.go) เป็นการเช็คตัวเลขใน Ticket ของผู้เล่นว่ามีตัวเลขตรงตามที่สุ่มได้หรือไม่
 ถ้ามีจะ Return ตำแหน่งของเลขที่พบเป็น Row และ Column หรือ ถ้าไม่พบจะ Return -1,-1 เหตุผลที่ใช้ -1 เนื่องจาก Array จะเริ่มที่
 Index 0 ซึ่ง -1 จะแทนค่าที่ไม่อยู่ใน Array
 
 ## Pointers
+คือ การอ้างถึง Address ใน Memory
+```
+func main() {
+	api := apiPackage.Api{GameService: &service.GameService{}}
+	http.HandleFunc("/bingo/start", api.StartGameHandler)
+	http.HandleFunc("/bingo/info", api.GetPlayersInfoHandler)
+	http.HandleFunc("/bingo/play", api.PlayHandler)
+	http.HandleFunc("/bingo/ticket/change", api.ChangeTicketHandler)
+	fs := http.FileServer(http.Dir("./public"))
+	http.Handle("/bingogame/", http.StripPrefix("/bingogame/", fs))
+
+	log.Fatal(http.ListenAndServe(":3000", nil))
+}
+```
+จากฟังก์ชั่น Main ข้างต้น (ในไฟล์ main.go) มีการใช้ pointer &service.GameService{} โดยใช้ & นำหน้าตัวแปร service.GameService{} เพื่อ Assign ค่าให้กับ Struct GameService ผ่านการระบุ Address ใน Memory
 ## Structs
 
 ```
