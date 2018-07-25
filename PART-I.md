@@ -206,7 +206,7 @@ func main() {
 ```
 จากฟังก์ชั่น Main ข้างต้น (ในไฟล์ main.go) มีการใช้ pointer &service.GameService{} โดยใช้ & นำหน้าตัวแปร service.GameService{} เพื่อ Assign ค่าให้กับ Struct GameService ผ่านการระบุ Address ใน Memory
 ## Structs
-struct คือ ชนิดข้อมูลที่เรากำหนดได้เอง ยกตัวอย่างเช่น
+คือ ชนิดข้อมูลที่เรากำหนดได้เอง ยกตัวอย่างเช่น
 ```
 type Ticket struct {
 	SizeX int       `json:"sizeX"`
@@ -216,6 +216,22 @@ type Ticket struct {
 ```
 จาก Struct ข้างต้น (ในไฟล์ model.go) กำหนด Struct ชื่อว่า Ticket และมี Field ทั้งหมด 3 Field และมีการกำหนด Type ให้แต่ละ Field
 ## Methods
+ภาษาโกไม่มีการสร้าง class แต่สามารถสร้าง ​​Method ให้ชนิดตัวแปรได้  Method ก็คือฟังก์ชั่นที่มี receiver ซึ่งเป็น argument แบบพิเศษ ซึ่ง receiver ตัวนี้จะปรากฎอยู่ระหว่าง func และชื่อ Method ยกตัวอย่างเช่น
+```
+type Game struct {
+	Players       []Player `json:"players"`
+	NumberBox     []int    `json:"numberBox"`
+	HistoryPickUp []int    `json:"historyPickUp"`
+}
+func (g *Game) PickUpNumber() int {
+	var pickUpNumber int
+	pickUpNumber, g.NumberBox = g.NumberBox[0], g.NumberBox[1:]
+	g.HistoryPickUp = append(g.HistoryPickUp, pickUpNumber)
+	return pickUpNumber
+}
+```
+จากฟังก์ชัน PickUpNumber จะมีการกำหนด receiver เป็น  func (g *Game) PickUpNumber() int {...} ซึ่ง (g *Game) เป็น Struct ของ Game และมีการ Set ค่าให้กับ Struct เช่น g.NumberBox = g.NumberBox[0], g.NumberBox[1:] เป็นการ Set ค่าให้กับ Field NumberBox
+
 ## Interfaces
 ## Errors
 ```
