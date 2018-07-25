@@ -321,7 +321,7 @@ func (gs *GameService) NewGame(playerNames []string) error {
 }
 ```
 
-##strings.Join
+## strings.Join
 
 
 คือ จะเป็นการเพิ่มค่า single string เข้าไประหว่าง element 
