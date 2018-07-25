@@ -223,6 +223,8 @@ for index := len(shuffle) - 1; index > 0; index-- {
 ## Number Parsing
 คือการแปลง Data type ของตัวเลข เช่น จาก string ไปเป็น integer หรือ floating point
 ```
+if expectedlength != len(actualNumbers)
+จาก Test_NewNumberBox_Input_75_Should_Be_Number_1_To_75 package bingogame_test
 ```
 ## Fmt
 ## Net/http
