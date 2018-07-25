@@ -233,6 +233,17 @@ func (g *Game) PickUpNumber() int {
 จากฟังก์ชัน PickUpNumber จะมีการกำหนด receiver เป็น  func (g *Game) PickUpNumber() int {...} ซึ่ง (g *Game) เป็น Struct ของ Game และมีการ Set ค่าให้กับ Struct เช่น g.NumberBox = g.NumberBox[0], g.NumberBox[1:] เป็นการ Set ค่าให้กับ Field NumberBox
 
 ## Interfaces
+คือ การจัดกลุ่มพฤติกรรม (Action) ที่เกี่ยวข้องกันหรือประเภทเดียวกันเอาไว้ด้วยกัน ยกตัวอย่าง
+```
+type Service interface {
+	NewGame(playerOneName, playerTwoName string) error
+	GetPlayerInfo() PlayerInfoResponse
+	PlayGame() bingogame.PlayResponse
+	ChangeTicket(playerName string) bingogame.Player
+}
+```
+จาก interface Service ข้างต้น จะเก็บพฤติกรรมที่เกี่ยวข้องกับเกมส์ Bingo ทั้งหมดได้แก่ NewGame(เริ่มเกมส์) GetPlayerInfo(ดึงข้อมูลรายละเอียดผู้เล่น) PlayGame(เล่นเกมส์) ChangeTicket(การเปลี่ยน Ticket)
+
 ## Errors
 ```
 if expectedlength != len(actualNumbers) {
