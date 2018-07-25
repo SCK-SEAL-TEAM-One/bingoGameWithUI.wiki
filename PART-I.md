@@ -216,7 +216,7 @@ type Ticket struct {
 ```
 จาก Struct ข้างต้น (ในไฟล์ model.go) กำหนด Struct ชื่อว่า Ticket และมี Field ทั้งหมด 3 Field และมีการกำหนด Type ให้แต่ละ Field
 ## Methods
-ภาษาโกไม่มีการสร้าง class แต่สามารถสร้าง ​​Method ให้ชนิดตัวแปรได้  Method ก็คือฟังก์ชั่นที่มี receiver ซึ่งเป็น argument แบบพิเศษ ซึ่ง receiver ตัวนี้จะปรากฎอยู่ระหว่าง func และชื่อ Method ยกตัวอย่างเช่น
+ภาษา Go ไม่มีการสร้าง class แต่สามารถสร้าง ​​Method ให้ชนิดตัวแปรได้  Method ก็คือฟังก์ชั่นที่มี receiver ซึ่งเป็น argument แบบพิเศษ ซึ่ง receiver ตัวนี้จะปรากฎอยู่ระหว่าง func และชื่อ Method ยกตัวอย่างเช่น
 ```
 type Game struct {
 	Players       []Player `json:"players"`
