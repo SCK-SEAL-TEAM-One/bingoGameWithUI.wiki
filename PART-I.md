@@ -190,7 +190,7 @@ func (p Player) CheckNumber(number int) (int, int) {
 Index 0 ซึ่ง -1 จะแทนค่าที่ไม่อยู่ใน Array
 
 ## Pointers
-คือ การอ้างถึง Address ใน Memory
+คือ การอ้างถึง Address ใน Memory ยกตัวอย่างเช่น
 ```
 func main() {
 	api := apiPackage.Api{GameService: &service.GameService{}}
@@ -206,15 +206,15 @@ func main() {
 ```
 จากฟังก์ชั่น Main ข้างต้น (ในไฟล์ main.go) มีการใช้ pointer &service.GameService{} โดยใช้ & นำหน้าตัวแปร service.GameService{} เพื่อ Assign ค่าให้กับ Struct GameService ผ่านการระบุ Address ใน Memory
 ## Structs
-
+struct คือ ชนิดข้อมูลที่เรากำหนดได้เอง ยกตัวอย่างเช่น
 ```
 type Ticket struct {
 	SizeX int       `json:"sizeX"`
 	SizeY int       `json:"sizeY"`
 	Grid  [][]State `json:"grid"`
 }
-จาก package bingogame
 ```
+จาก Struct ข้างต้น (ในไฟล์ model.go) กำหนด Struct ชื่อว่า Ticket และมี Field ทั้งหมด 3 Field และมีการกำหนด Type ให้แต่ละ Field
 ## Methods
 ## Interfaces
 ## Errors
