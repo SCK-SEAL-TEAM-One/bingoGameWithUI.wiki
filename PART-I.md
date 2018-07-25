@@ -251,7 +251,6 @@ if expectedlength != len(actualNumbers) {
 	}
 จาก Test_NewNumberBox_Input_75_Should_Be_Number_1_To_75 package bingogame_test
 ```
-## String Formatting
 ## JSON
 คือ Java Script Object Notation เป็นวิธีการที่ทำให้ JavaScript แลกเปลี่ยนข้อมูลกับ Server ได้ 
 ```
@@ -287,7 +286,6 @@ for index := len(shuffle) - 1; index > 0; index-- {
 if expectedlength != len(actualNumbers)
 จาก Test_NewNumberBox_Input_75_Should_Be_Number_1_To_75 package bingogame_test
 ```
-## Fmt
 ## Net/http
 
 
