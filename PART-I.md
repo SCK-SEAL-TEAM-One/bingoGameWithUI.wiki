@@ -204,7 +204,21 @@ for index := len(shuffle) - 1; index > 0; index-- {
 จากฟังก์ชัน Shuffle package bingogame
 ```
 ## Random Numbers
+คือ pseudorandom number generator (PRNG)หรือที่รู้จักกันคือ deterministic random bit generator (DRBG) 
+ที่ว่าเป็นการสุ่มแบบเทียมคือ เป็นการสุ่มแบบมีลำดับ
+```
+for index := len(shuffle) - 1; index > 0; index-- {
+		secondsSince1970 := time.Now().UTC().UnixNano()
+		rand.Seed(secondsSince1970)
+		randomIndex := rand.Intn(index + 1)
+		shuffle[index], shuffle[randomIndex] = shuffle[randomIndex], shuffle[index]
+	}
+จากฟังก์ชัน Shuffle package bingogame
+```
 ## Number Parsing
+คือการแปลง Data type ของตัวเลข เช่น จาก string ไปเป็น integer หรือ floating point
+```
+```
 ## Fmt
 ## Net/http
 
