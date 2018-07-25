@@ -178,10 +178,13 @@ func NewNumberBox(endNumber int) []int {
 ```
 ## Pointers
 ## Structs
+
+```
 type StartGameRequest struct {
 	PlayerOne string `json:"playerOne"`
 	PlayerTwo string `json:"playerTwo"`
 }
+```
 ## Methods
 ## Interfaces
 ## Errors
