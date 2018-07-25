@@ -190,6 +190,12 @@ type Ticket struct {
 ## Methods
 ## Interfaces
 ## Errors
+```
+if expectedlength != len(actualNumbers) {
+		t.Errorf("expected Array Length  %v but got %v", expectedlength, len(actualNumbers))
+	}
+จาก Test_NewNumberBox_Input_75_Should_Be_Number_1_To_75 package bingogame_test
+```
 ## String Formatting
 ## JSON
 คือ Java Script Object Notation เป็นวิธีการที่ทำให้ JavaScript แลกเปลี่ยนข้อมูลกับ Server ได้ 
